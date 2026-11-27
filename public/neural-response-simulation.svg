@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#111B31"/>
+    </linearGradient>
+    <linearGradient id="connection" x1="120" y1="240" x2="720" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity=".16"/>
+      <stop offset=".52" stop-color="#818CF8" stop-opacity=".52"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#64748B" stroke-opacity=".09"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="675" rx="28" fill="url(#grid)"/>
+  <circle cx="380" cy="340" r="290" fill="#312E81" fill-opacity=".12"/>
+
+  <text x="64" y="78" fill="#67E8F9" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">COMPUTATIONAL NEUROSCIENCE</text>
+  <text x="64" y="126" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="36" font-weight="700">Neural response simulation</text>
+  <text x="64" y="158" fill="#94A3B8" font-family="Arial, sans-serif" font-size="17">Drosophila connectome · Brian2 · sensory spike trains</text>
+
+  <g stroke="url(#connection)" stroke-width="2">
+    <path d="M115 288 203 226 288 282 377 209 468 266 554 207 650 263"/>
+    <path d="M115 288 197 358 288 282 374 379 468 266 551 361 650 263"/>
+    <path d="M115 288 198 430 288 282 375 466 468 266 555 446 650 263"/>
+    <path d="M203 226 197 358 377 209 374 379 554 207 551 361"/>
+    <path d="M197 358 198 430 374 379 375 466 551 361 555 446"/>
+    <path d="M288 282 468 266 650 263"/>
+    <path d="M377 209 468 266 554 207"/>
+    <path d="M374 379 468 266 551 361"/>
+  </g>
+  <g fill="#0B1020" stroke="url(#node)" stroke-width="3">
+    <circle cx="115" cy="288" r="10"/>
+    <circle cx="203" cy="226" r="8"/>
+    <circle cx="197" cy="358" r="11"/>
+    <circle cx="198" cy="430" r="7"/>
+    <circle cx="288" cy="282" r="14"/>
+    <circle cx="377" cy="209" r="9"/>
+    <circle cx="374" cy="379" r="12"/>
+    <circle cx="375" cy="466" r="8"/>
+    <circle cx="468" cy="266" r="15"/>
+    <circle cx="554" cy="207" r="8"/>
+    <circle cx="551" cy="361" r="12"/>
+    <circle cx="555" cy="446" r="7"/>
+    <circle cx="650" cy="263" r="11"/>
+  </g>
+  <g fill="#67E8F9" filter="url(#glow)">
+    <circle cx="288" cy="282" r="3"/>
+    <circle cx="468" cy="266" r="4"/>
+    <circle cx="551" cy="361" r="3"/>
+  </g>
+
+  <rect x="64" y="526" width="640" height="88" rx="18" fill="#111827" fill-opacity=".88" stroke="#334155"/>
+  <text x="88" y="560" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">CONNECTOME MODEL</text>
+  <text x="88" y="595" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="25" font-weight="700">1,000,000</text>
+  <path d="M276 584h62m-11-11 11 11-11 11" stroke="#67E8F9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="366" y="595" fill="#67E8F9" font-family="Arial, sans-serif" font-size="25" font-weight="700">10,000 neurons</text>
+  <text x="88" y="633" fill="#64748B" font-family="Arial, sans-serif" font-size="12">Compressed model with preserved spike-frequency patterns</text>
+
+  <rect x="752" y="184" width="384" height="392" rx="24" fill="#0F172A" stroke="#334155"/>
+  <text x="782" y="226" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="1">SPIKE RESPONSE</text>
+  <text x="782" y="251" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">Sensory stimulation frequency sweep</text>
+  <g stroke="#334155" stroke-width="1">
+    <path d="M804 293H1104M804 333H1104M804 373H1104M804 413H1104M804 453H1104"/>
+    <path d="M854 278V463M904 278V463M954 278V463M1004 278V463M1054 278V463M1104 278V463"/>
+  </g>
+  <path d="M804 463V278M804 463H1104" stroke="#64748B" stroke-width="1.5"/>
+  <g stroke="#67E8F9" stroke-width="3" stroke-linecap="round">
+    <path d="M828 286v14m32-14v14m61-14v14m22-14v14m49-14v14m30-14v14m58-14v14"/>
+    <path d="M816 326v14m48-14v14m28-14v14m68-14v14m24-14v14m54-14v14m42-14v14"/>
+    <path d="M838 366v14m29-14v14m45-14v14m35-14v14m65-14v14m29-14v14m43-14v14"/>
+    <path d="M815 406v14m55-14v14m35-14v14m52-14v14m27-14v14m61-14v14m41-14v14"/>
+    <path d="M829 446v14m35-14v14m62-14v14m31-14v14m48-14v14m35-14v14m55-14v14"/>
+  </g>
+  <text x="782" y="511" fill="#64748B" font-family="Arial, sans-serif" font-size="11" letter-spacing="1">NEURON ACTIVITY</text>
+  <g>
+    <rect x="782" y="527" width="36" height="14" rx="3" fill="#164E63"/>
+    <rect x="822" y="527" width="36" height="14" rx="3" fill="#0E7490"/>
+    <rect x="862" y="527" width="36" height="14" rx="3" fill="#0891B2"/>
+    <rect x="902" y="527" width="36" height="14" rx="3" fill="#22D3EE"/>
+    <rect x="942" y="527" width="36" height="14" rx="3" fill="#67E8F9"/>
+    <rect x="982" y="527" width="36" height="14" rx="3" fill="#818CF8"/>
+    <rect x="1022" y="527" width="36" height="14" rx="3" fill="#A78BFA"/>
+    <rect x="1062" y="527" width="36" height="14" rx="3" fill="#C4B5FD"/>
+  </g>
+  <text x="782" y="560" fill="#64748B" font-family="Arial, sans-serif" font-size="11">LOW</text>
+  <text x="1064" y="560" fill="#64748B" font-family="Arial, sans-serif" font-size="11">HIGH</text>
+</svg>

@@ -46,7 +46,9 @@ export default function ProjectsSection() {
                                 dates={project.dates}
                                 tags={project.technologies}
                                 image={project.image}
+                                imageAlt={project.imageAlt}
                                 video={project.video}
+                                embedUrl={project.embedUrl}
                                 links={project.links}
                             />
                         </BlurFade>

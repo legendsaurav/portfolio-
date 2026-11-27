@@ -20,8 +20,15 @@ const geistMono = Geist_Mono({
   variable: "--font-mono",
 });
 
+const siteUrl = new URL(
+  process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:3000")
+);
+
 export const metadata: Metadata = {
-  metadataBase: new URL(DATA.url),
+  metadataBase: siteUrl,
   title: {
     default: DATA.name,
     template: `%s | ${DATA.name}`,
@@ -30,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `${DATA.name}`,
     description: DATA.description,
-    url: DATA.url,
+    url: siteUrl.toString(),
     siteName: `${DATA.name}`,
     locale: "en_US",
     type: "website",
